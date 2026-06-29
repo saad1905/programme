@@ -46,7 +46,7 @@ const LanguageSelector = () => {
             type="button"
             onClick={() =>
               openLink(
-                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_FR.pdf"
+                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_FR+-+30.06.26.pdf"
               )
             }
           >
