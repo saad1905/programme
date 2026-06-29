@@ -28,9 +28,9 @@
 }
 
 .assises-logo-header {
-  width: clamp(68px, 18vw, 122px);
-  max-width: 30vw;
-  max-height: clamp(78px, 20vw, 138px);
+  width: clamp(78px, 21vw, 148px);
+  max-width: 34vw;
+  max-height: clamp(90px, 24vw, 166px);
 }
 
 .app-logo-header {
@@ -188,7 +188,7 @@
   }
 
   .assises-logo-header {
-    width: 62px;
+    width: 72px;
   }
 
   .app-logo-header {
