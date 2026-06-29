@@ -35,7 +35,7 @@ const LanguageSelector = () => {
             type="button"
             onClick={() =>
               openLink(
-                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_AR.pdf"
+                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_AR+fin.pdf"
               )
             }
           >
@@ -46,7 +46,7 @@ const LanguageSelector = () => {
             type="button"
             onClick={() =>
               openLink(
-                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_FR+-+30.06.26.pdf"
+                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_FR+-+FINAL.pdf"
               )
             }
           >
@@ -57,7 +57,7 @@ const LanguageSelector = () => {
             type="button"
             onClick={() =>
               openLink(
-                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda+3rd+english+Forum+Public+Administration.pdf"
+                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/29062026+-+Agenda+-+En+final.pdf"
               )
             }
           >
