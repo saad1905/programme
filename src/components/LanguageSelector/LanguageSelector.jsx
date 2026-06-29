@@ -1,43 +1,41 @@
 import React from "react";
 import "./LanguageSelector.css";
 import logo from "../../assets/logo.png";
-import logoAssises from "../../assets/logo_assises.png";
+import logoAssises from "../../assets/escwa-01-01-3-removebg-preview.png";
+import footerImage from "../../assets/footer.png";
 
 const LanguageSelector = () => {
   const openLink = (url) => {
-    window.open(url, "_blank");
+    window.open(url, "_blank", "noopener,noreferrer");
   };
 
   return (
     <div className="page-container">
       <header className="header">
-        <img
-            src={logoAssises}
-            alt="Logo Assises IA"
-            className="assises-logo-header"
-        />
+        <img src={logo} alt="Logo principal" className="app-logo-header" />
 
         <img
-            src={logo}
-            alt="Logo principal"
-            className="app-logo-header"
+          src={logoAssises}
+          alt="Logo Assises IA"
+          className="assises-logo-header"
         />
-        </header>
-
+      </header>
 
       <main className="content">
-        {/* 🆕 Titre avec logo à gauche */}
         <div className="title-with-logo">
-        <h1 className="main-title">Rapport de synthèse des Assises de l’IA</h1>
+          <h1 className="main-title">
+            Programme du Troisième Forum arabe de l’Administration publique
+          </h1>
         </div>
 
         <h2>Choisissez votre langue</h2>
 
-        <div className="buttons">
+        <div className="buttons" aria-label="Choix de la langue du rapport">
           <button
+            type="button"
             onClick={() =>
               openLink(
-                "https://les-assises-nationales-de-l-intelligence-artificielle-2025.s3.eu-north-1.amazonaws.com/Rapport+de+Synthe%CC%80se+VArabe.pdf"
+                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_AR.pdf"
               )
             }
           >
@@ -45,19 +43,10 @@ const LanguageSelector = () => {
           </button>
 
           <button
+            type="button"
             onClick={() =>
               openLink(
-                "https://les-assises-nationales-de-l-intelligence-artificielle-2025.s3.eu-north-1.amazonaws.com/Rapport+de+Synthe%CC%80se+VTif++Finalise%CC%81.pdf"
-              )
-            }
-          >
-            ⵜⴰⵎⴰⵣⵉⵖⵜ
-          </button>
-
-          <button
-            onClick={() =>
-              openLink(
-                "https://les-assises-nationales-de-l-intelligence-artificielle-2025.s3.eu-north-1.amazonaws.com/Rapport+de+Synthe%CC%80se+V7+VF.pdf"
+                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_FR.pdf"
               )
             }
           >
@@ -65,9 +54,10 @@ const LanguageSelector = () => {
           </button>
 
           <button
+            type="button"
             onClick={() =>
               openLink(
-                "https://les-assises-nationales-de-l-intelligence-artificielle-2025.s3.eu-north-1.amazonaws.com/Rapport+de+Synthe%CC%80se+ANG.pdf"
+                "https://forum-arabe-administration-publique.s3.eu-west-2.amazonaws.com/Agenda_Forum_En.pdf"
               )
             }
           >
@@ -75,6 +65,10 @@ const LanguageSelector = () => {
           </button>
         </div>
       </main>
+
+      <footer className="footer">
+        <img src={footerImage} alt="" className="footer-image" />
+      </footer>
     </div>
   );
 };
