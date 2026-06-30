@@ -113,6 +113,13 @@
   gap: 12px;
 }
 
+.brochure-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
 .buttons button,
 .brochure-actions button {
   width: 100%;
@@ -156,10 +163,6 @@
   margin-bottom: clamp(16px, 4vw, 22px);
 }
 
-.brochure-actions {
-  width: 100%;
-}
-
 .footer {
   width: 100%;
   margin-top: auto;
@@ -185,18 +188,20 @@
 }
 
 @media (min-width: 640px) {
-  .buttons {
+  .buttons,
+  .brochure-actions {
     width: min(100%, 620px);
     flex-direction: row;
     gap: 14px;
   }
 
-  .buttons button {
+  .buttons button,
+  .brochure-actions button {
     flex: 1 1 0;
   }
 
   .brochure-section {
-    width: min(100%, 460px);
+    width: min(100%, 620px);
   }
 }
 
